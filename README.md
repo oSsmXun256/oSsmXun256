@@ -10,7 +10,5 @@
 
 | 分野 | 言語・ツール |
 | --- | --- |
-| Web 開発 | JavaScript、Node.js、PHP、Python、HTML、CSS |
+| Web 開発 | Rust、JavaScript、Node.js |
 | OS | Ubuntu、Windows |
-| Web サーバー | Apache、Nginx |
-| エディター・IDE | Visual Studio Code、IntelliJ IDEA |
